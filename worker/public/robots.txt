@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gcc-ai-compliance-audit.madonamero8.workers.dev/sitemap.xml

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1626"/>
+      <stop offset="100%" stop-color="#132642"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4D87A"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="url(#gold)" stroke-width="2.5"/>
+  <path d="M12 24L21 32L12 40" stroke="#00D4FF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="22" y1="42" x2="31" y2="42" stroke="#D4AF37" stroke-width="3.4" stroke-linecap="round"/>
+  <text x="33" y="40" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-weight="900" font-size="18" letter-spacing="-0.5">AI</text>
+  <path d="M51 11L52.6 15.4L57 17L52.6 18.6L51 23L49.4 18.6L45 17L49.4 15.4Z" fill="#D4AF37"/>
+</svg>
